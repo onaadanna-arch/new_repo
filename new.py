@@ -9,9 +9,7 @@ package1.first.sub()
 print()
 print("yeeye!!!")
 
-print("Frank")
-
-
+print("HELLO")
 
 
 
